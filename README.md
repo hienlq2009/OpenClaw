@@ -1,1 +1,1 @@
-Nhánh tạm: video podcast Dòng Pháp chờ đăng YouTube. Sẽ xoá sau khi đăng.
+Nhánh tạm đã dùng xong (video podcast Dòng Pháp đã đăng YouTube). Có thể xoá nhánh này.
